@@ -1,0 +1,29 @@
+{
+  "insects": [
+    {
+      "name": "Мураха",
+      "speed": 9.6,
+      "mass": 0.501,
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Жук-олень",
+      "speed": 1,
+      "mass": 3.5
+    },
+    {
+      "name": "Джміль",
+      "speed": 3.8,
+      "mass": 1.071,
+      "id": "y47YJz7j7cU"
+    },
+    {
+      "name": "Богомол",
+      "speed": 5.7,
+      "mass": 7.991,
+      "id": "n6gXC_1QkvA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
