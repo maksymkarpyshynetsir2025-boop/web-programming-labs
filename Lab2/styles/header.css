@@ -1,0 +1,85 @@
+.site-header {
+    position: relative;
+    height: 60px;
+    padding-top: 13px;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 60px;
+}
+
+.logo {
+    width: 79px;
+    height: 38px;
+    font-weight: 900;
+    font-size: 26px;
+    line-height: 38px;
+    color: var(--price-navy);
+    margin-right: auto;
+}
+
+.main-nav {
+    display: flex;
+    gap: 60px;
+}
+
+.main-nav .nav-link {
+    font-size: 14px;
+    line-height: 24px;
+    color: var(--nav-gray);
+    transition: color 0.3s ease;
+}
+
+.main-nav .nav-link:hover {
+    color: var(--navy);
+}
+
+.header-actions {
+    display: flex;
+    gap: 26px;
+}
+
+.btn-learn,
+.btn-buy {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 104px;
+    height: 26px;
+    font-weight: 500;
+    font-size: 12px;
+    border-radius: 2px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-learn {
+    background: #111B47;
+    color: #FFFFFF;
+}
+
+.btn-buy {
+    background: #FFD166;
+    color: #111B47;
+}
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    padding: 5px;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--navy);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
